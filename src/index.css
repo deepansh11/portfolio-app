@@ -1,0 +1,35 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&family=Space+Grotesk:wght@500;700&display=swap');
+
+:root {
+  --bg-top: #fff9ef;
+  --bg-bottom: #eef8ff;
+  --surface: rgba(255, 255, 255, 0.83);
+  --line: #e2e8f0;
+  --text-strong: #0f172a;
+  --text-main: #1e293b;
+  --text-soft: #475569;
+  --accent-strong: #c2410c;
+  --font-body: 'Manrope', 'Segoe UI', sans-serif;
+  --font-heading: 'Space Grotesk', 'Avenir Next', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  line-height: 1.5;
+  color: var(--text-main);
+  background:
+    radial-gradient(circle at 12% 16%, rgba(251, 191, 36, 0.2), transparent 28%),
+    radial-gradient(circle at 84% 24%, rgba(56, 189, 248, 0.22), transparent 30%),
+    linear-gradient(160deg, var(--bg-top), var(--bg-bottom));
+}
